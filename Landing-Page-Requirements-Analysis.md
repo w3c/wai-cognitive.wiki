@@ -19,9 +19,12 @@ And:
 * [future] When people use external search engines on "cognitive accessibility", this page is the first result.
 
 ## Audience
-* Policy Makers <-- an important audience for this page
-* Advocates
+Primary audience for this page:
+* Policy Makers _<-- an important audience for this page_
+* COGA advocates
 * Accessibility specialists
+
+Secondary audiences for this page (and primary audiences for later sub-pages):
 * Developers
 * Designers
 * Project managers
