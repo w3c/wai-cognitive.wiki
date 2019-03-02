@@ -33,7 +33,7 @@ Secondary audiences for this page (and primary audiences for later sub-pages):
 ### User Tasks
 
 * We're writing policies and researching cognitive accessibility guidelines/standards.
-* Our primary audience is [people with cognitive disabilities | students with learning disabilities ]. We want to create a highly accessible user experience for these specific users.
+* Our primary audience is [people with cognitive disabilities | students with learning disabilities ]. We want to create a highly accessible user experience for these specific users. [will be in linked material later]
 * @@ ...
 
 ## Similar landing pages
