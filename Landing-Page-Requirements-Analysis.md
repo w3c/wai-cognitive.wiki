@@ -1,5 +1,5 @@
 ## Purpose
-* Provide a landing page for people wanting information about cognitive accessibility.
+* Provide a landing page for people wanting information about cognitive accessibility.<br>&mdash; that is clear and concise/succinct/short
 
 Answer the questions:
 * Does WCAG cover cognitive accessibility?
