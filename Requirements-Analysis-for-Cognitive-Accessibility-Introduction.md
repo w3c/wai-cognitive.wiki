@@ -15,13 +15,14 @@ For now, below is written as if it is an additional page &mdash; yet we might de
 A somewhat similar page is [Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users](https://www.w3.org/WAI/older-users/). A primary purpose of that page was to encourage people who were focusing on older users to use existing web accessibility guidelines and resources (rather than creating new ones just for older users). ([Requirements for the Older Users and Web Accessibility page](https://www.w3.org/WAI/older-users/changelog/))
 
 ## Purpose
-* Provide a consumable, not-overwhelming introduction to for people with cognitive and learning disabilities (“CaLD” and “cognitive accessibility” for short just in this internal document).
-* Point people to related resources with more information.
+* Provide a consumable, short, welcoming introduction to accessibility for people with cognitive and learning disabilities _(“CaLD” and “cognitive accessibility” for short just in this internal document)_.
+* Direct people to related resources with more information.
 
 ## Objectives
-* People get a good understanding of the scope of cognitive accessibility.
+* People get an idea of the scope of cognitive accessibility.
 * People are compelled to make their products better for people with CaLD.
-* People easily get more info for their specific interests:
+* People easily get to more info for their specific interests:
+   * Everyone who wants to understand CaLD more – get to https://www.w3.org/WAI/people-use-web/abilities-barriers/#cognitive
    * Designers, developers, and content creators – get to the Design Patterns.
    * Project managers – get to the Planning and Managing suite, and the Involving Users pages.
    * Usability professionals – get to the Involving Users pages.
@@ -38,3 +39,7 @@ Primary audiences for this page:
 Also:
 * Cognitive accessibility advocates
 * Accessibility specialists
+
+## Open Issues
+* What are the pros and cons of expanding the existing [Cognitive Accessibility at W3C](https://www.w3.org/WAI/cognitive/) page to cover these different goals, objectives, audience &mdash; vs. creating a new page?
+* If we used the existing page, would we change the title? Would we change the location in the IA, e.g., put it under “Accessibility Fundamentals”? 
