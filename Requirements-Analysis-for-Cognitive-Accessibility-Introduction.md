@@ -1,0 +1,39 @@
+## Background
+The purpose of the existing page [Cognitive Accessibility at W3C](https://www.w3.org/WAI/cognitive/) was to answer the questions:
+* Does WCAG cover cognitive accessibility?
+* What is W3C WAI doing related to cognitive accessibility?
+
+(More info is in the [Requirements Analysis for the "Cognitive Accessibility at W3C" Page](https://github.com/w3c/wai-cognitive/wiki/%22Cognitive-Accessibility-at-W3C%22-Page---Requirements-Analysis).)
+
+This requirements page is an initial draft of EOWG's idea to either:
+* Change that page to meet other goals
+or
+* Create a new page to meet other goals
+
+For now, below is written as if it is an additional page &mdash; yet we might decide to have just one page.
+
+A somewhat similar page is [Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users](https://www.w3.org/WAI/older-users/). The purpose of that page was to inform people who were focusing on older users that they can use existing web accessibility guidelines, etc. ([Requirements for the Older Users and Web Accessibility page](https://www.w3.org/WAI/older-users/changelog/))
+
+## Purpose
+* Provide a consumable, not-overwhelming introduction to for people with cognitive and learning disabilities (“CaLD” and “cognitive accessibility” for short just in this internal document).
+* Point people to related resources with more information.
+
+## Objectives
+* People get a good understanding of the scope of cognitive accessibility.
+* People are compelled to make their products better for people with CaLD.
+* People easily get more info for their specific interests:
+   * Designers, developers, and content creators – get to the Design Patterns.
+   * Project managers – get to the Planning and Managing suite, and the Involving Users pages.
+   * Usability professionals – get to the Involving Users pages.
+   * Policy makers get to [Cognitive Accessibility at W3C](https://www.w3.org/WAI/cognitive/)
+   * Advocates get to the relevant Perspectives Videos and the Business Case
+
+## Audience
+Primary audiences for this page:
+* Developers
+* Designers
+* Project managers
+* QA testers
+Also:
+* Cognitive accessibility advocates
+* Accessibility specialists
