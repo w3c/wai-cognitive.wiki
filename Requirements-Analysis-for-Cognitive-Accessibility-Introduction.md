@@ -12,7 +12,7 @@ or
 
 For now, below is written as if it is an additional page &mdash; yet we might decide to have just one page.
 
-A somewhat similar page is [Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users](https://www.w3.org/WAI/older-users/). The purpose of that page was to inform people who were focusing on older users that they can use existing web accessibility guidelines, etc. ([Requirements for the Older Users and Web Accessibility page](https://www.w3.org/WAI/older-users/changelog/))
+A somewhat similar page is [Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users](https://www.w3.org/WAI/older-users/). A primary purpose of that page was to encourage people who were focusing on older users to use existing web accessibility guidelines and resources (rather than creating new ones just for older users). ([Requirements for the Older Users and Web Accessibility page](https://www.w3.org/WAI/older-users/changelog/))
 
 ## Purpose
 * Provide a consumable, not-overwhelming introduction to for people with cognitive and learning disabilities (“CaLD” and “cognitive accessibility” for short just in this internal document).
